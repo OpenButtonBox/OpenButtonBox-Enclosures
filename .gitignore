@@ -1,0 +1,114 @@
+# ============================================================
+# FreeCAD Project .gitignore
+# ============================================================
+
+# -------------------------------
+# OS / Editor / Misc
+# -------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# VSCode project settings (optional—remove if you want them)
+.vscode/
+
+# Python bytecode (for macros, scripts, workbenches)
+__pycache__/
+*.pyc
+*.pyo
+
+
+# -------------------------------
+# FreeCAD backup & temp files
+# -------------------------------
+
+# FreeCAD creates backup files like MyPart.FCStd1, MyPart.FCStd2, etc.
+*.FCStd1
+*.FCStd2
+*.FCStd3
+*.FCStd4
+*.FCStd5
+*.FCStd~
+
+# FreeCAD temp files
+*.FCBak
+*.FCTmp
+
+# FreeCAD crash logs
+FreeCAD.log
+
+
+# -------------------------------
+# Generated / Exported CAD files
+# (Safe to regenerate, not hand-edited)
+# -------------------------------
+
+# Mesh exports
+*.stl
+*.obj
+*.ply
+*.3mf
+
+# 3D printing / slicer outputs
+*.gcode
+*.gco
+*.g
+gcode/
+*/gcode/
+**/gcode/
+
+# 2D drawing exports
+*.dxf
+*.dwg
+*.svg
+*.pdf
+
+# Geometry exchange formats
+*.step
+*.stp
+*.igs
+*.iges
+*.brep
+
+# Rendered images
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+
+# -------------------------------
+# Simulation / FEM
+# -------------------------------
+*.dat
+*.rmed
+*.inp
+*.frd
+*.vtk
+*.vtu
+*.vts
+*.vtp
+*.res
+*.xdmf
+*.out
+FEMResult*.xml
+
+
+# -------------------------------
+# Misc project artifacts
+# -------------------------------
+
+# Spreadsheet exports
+*.csv
+*.xlsx
+
+# Temporary archives
+*.zip
+*.tar
+*.gz
+*.7z
